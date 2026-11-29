@@ -25,18 +25,18 @@
 // ============================================================
 
 window.XHS_SNAPSHOT = {
-  date: "2026-11-27",
-  image: "assets/red-app-dashboard-2026-11-27.png",
-  width: 1840,
-  height: 1308
+  date: "2026-11-29",
+  image: "assets/red-app-dashboard-2026-11-29.png",
+  width: 1472,
+  height: 1234
 };
 
 window.WORKS = [
   {
     "title": "OC DOLL · 亚文化 OC 捏捏",
     "platform": "xiaohongshu",
-    "iconViewBox": "991 246 108 108",
-    "usage": 52000,
+    "iconViewBox": "888 166 108 108",
+    "usage": 64000,
     "en": "Pixel OC Dress-up",
     "media": [{ "video": "assets/ocdoll-demo.mp4", "poster": "assets/ocdoll-demo-poster.jpg", "ratio": 0.459 }],
     "proof": {
@@ -47,7 +47,7 @@ window.WORKS = [
     "role": "需求洞察 · 换装系统 · AI 角色聊天 · Vibe Coding",
     "link": "https://xhslink.cn/o/6q3zikWX3uH",
     "highlight": [
-      "5.2 万人使用"
+      "6.4 万人使用"
     ],
     "tags": [
       "V1.0.4"
@@ -56,7 +56,7 @@ window.WORKS = [
   {
     "title": "Y2K 彩钻贴纸",
     "platform": "xiaohongshu",
-    "iconViewBox": "46 246 108 108",
+    "iconViewBox": "6 166 108 108",
     "usage": 81000,
     "en": "Y2K Gem Sticker Maker",
     "media": [{ "video": "assets/gem-demo.mp4", "poster": "assets/gem-demo-poster.jpg", "ratio": 1.92 }],
@@ -73,7 +73,7 @@ window.WORKS = [
   {
     "title": "表情包合拍",
     "platform": "xiaohongshu",
-    "iconViewBox": "46 982 108 108",
+    "iconViewBox": "6 902 108 108",
     "usage": 52000,
     "en": "Meme Photo Studio",
     "media": [
@@ -97,8 +97,8 @@ window.WORKS = [
   {
     "title": "Let's 显化 · 向宇宙下单",
     "platform": "xiaohongshu",
-    "iconViewBox": "991 982 108 108",
-    "usage": 129000,
+    "iconViewBox": "888 902 108 108",
+    "usage": 130000,
     "en": "Universe Order",
     "qr": { "image": "assets/qr-universe-wechat.png", "label": "已上线微信小程序" },
     "desc": "把愿望转化为一张有仪式感的宇宙订单，围绕表达、分享与复访持续迭代。",
@@ -110,7 +110,7 @@ window.WORKS = [
       "images": ["assets/proof-universe-threads.jpg"]
     },
     "highlight": [
-      "12.9 万人使用"
+      "13 万人使用"
     ],
     "tags": [
       "V1.0.7"
@@ -158,7 +158,7 @@ window.WORKS = [
     "en": "Survivor Lineup Finder",
     "desc": "第五人格求生者阵容查询与配队工具。",
     "platform": "xiaohongshu",
-    "iconViewBox": "46 614 108 108",
+    "iconViewBox": "6 534 108 108",
     "usage": 99,
     "link": null,
     "highlight": ["99 人使用"],
