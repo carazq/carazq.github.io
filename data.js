@@ -36,7 +36,7 @@ window.WORKS = [
     "title": "OC DOLL · 亚文化 OC 捏捏",
     "platform": "xiaohongshu",
     "iconViewBox": "888 166 108 108",
-    "usage": 64000,
+    "usage": 70000,
     "en": "Pixel OC Dress-up",
     "media": [{ "video": "assets/ocdoll-demo.mp4", "poster": "assets/ocdoll-demo-poster.jpg", "ratio": 0.459 }],
     "proof": {
@@ -47,7 +47,7 @@ window.WORKS = [
     "role": "需求洞察 · 换装系统 · AI 角色聊天 · Vibe Coding",
     "link": "https://xhslink.cn/o/6q3zikWX3uH",
     "highlight": [
-      "6.4 万人使用"
+      "7 万人使用"
     ],
     "tags": [
       "V1.0.4"
