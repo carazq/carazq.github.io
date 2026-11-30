@@ -47,7 +47,8 @@ window.WORKS = [
     "role": "需求洞察 · 换装系统 · AI 角色聊天 · Vibe Coding",
     "link": "https://xhslink.cn/o/6q3zikWX3uH",
     "highlight": [
-      "7 万人使用"
+      "7 万人使用",
+      "次留 5.8%"
     ],
     "tags": [
       "V1.0.4"
@@ -110,7 +111,8 @@ window.WORKS = [
       "images": ["assets/proof-universe-threads.jpg"]
     },
     "highlight": [
-      "13 万人使用"
+      "13 万人使用",
+      "次留 8%"
     ],
     "tags": [
       "V1.0.7"
